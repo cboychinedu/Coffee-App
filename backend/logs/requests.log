@@ -1,0 +1,62 @@
+2026-11-30 06:24:10 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.3:3001
+2026-11-30 06:24:10 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 06:24:10 - INFO -  * Restarting with stat
+2026-11-30 06:24:10 - WARNING -  * Debugger is active!
+2026-11-30 06:24:10 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:36:09 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.3:3001
+2026-11-30 06:36:09 - INFO - [33mPress CTRL+C to quit[0m
+2026-11-30 06:36:09 - INFO -  * Restarting with stat
+2026-11-30 06:36:10 - WARNING -  * Debugger is active!
+2026-11-30 06:36:10 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:36:59 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/loginRoute/loginRoute.py', reloading
+2026-11-30 06:36:59 - INFO -  * Restarting with stat
+2026-11-30 06:36:59 - WARNING -  * Debugger is active!
+2026-11-30 06:36:59 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:37:14 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/loginRoute/loginRoute.py', reloading
+2026-11-30 06:37:14 - INFO -  * Restarting with stat
+2026-11-30 06:37:14 - WARNING -  * Debugger is active!
+2026-11-30 06:37:14 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:37:36 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/loginRoute/loginRoute.py', reloading
+2026-11-30 06:37:36 - INFO -  * Restarting with stat
+2026-11-30 06:37:37 - WARNING -  * Debugger is active!
+2026-11-30 06:37:37 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:37:58 - INFO - Request: POST /auth/login - IP: 172.20.10.3
+2026-11-30 06:37:58 - INFO - 172.20.10.3 - - [30/Nov/2026 06:37:58] "[35m[1mPOST /auth/login HTTP/1.1[0m" 500 -
+2026-11-30 06:38:48 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/app.py', reloading
+2026-11-30 06:38:48 - INFO -  * Restarting with stat
+2026-11-30 06:38:49 - WARNING -  * Debugger is active!
+2026-11-30 06:38:49 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:38:54 - INFO - Request: POST /auth/login - IP: 172.20.10.3
+2026-11-30 06:38:54 - WARNING - 404 Error: User tried to access /auth/login
+2026-11-30 06:38:54 - INFO - 172.20.10.3 - - [30/Nov/2026 06:38:54] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2026-11-30 06:39:18 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/loginRoute/loginRoute.py', reloading
+2026-11-30 06:39:18 - INFO -  * Restarting with stat
+2026-11-30 06:39:18 - WARNING -  * Debugger is active!
+2026-11-30 06:39:18 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:39:28 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/registerRoute/registerRoute.py', reloading
+2026-11-30 06:39:28 - INFO -  * Restarting with stat
+2026-11-30 06:39:29 - WARNING -  * Debugger is active!
+2026-11-30 06:39:29 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:40:49 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/authRoute.py', reloading
+2026-11-30 06:40:50 - INFO -  * Restarting with stat
+2026-11-30 06:40:50 - WARNING -  * Debugger is active!
+2026-11-30 06:40:50 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:41:05 - INFO - Request: POST /auth/login - IP: 172.20.10.3
+2026-11-30 06:41:05 - WARNING - 404 Error: User tried to access /auth/login
+2026-11-30 06:41:05 - INFO - 172.20.10.3 - - [30/Nov/2026 06:41:05] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2026-11-30 06:41:16 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/loginRoute/loginRoute.py', reloading
+2026-11-30 06:41:16 - INFO -  * Restarting with stat
+2026-11-30 06:41:16 - WARNING -  * Debugger is active!
+2026-11-30 06:41:16 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:41:22 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/registerRoute/registerRoute.py', reloading
+2026-11-30 06:41:23 - INFO -  * Restarting with stat
+2026-11-30 06:41:23 - WARNING -  * Debugger is active!
+2026-11-30 06:41:23 - INFO -  * Debugger PIN: 133-917-514
+2026-11-30 06:41:26 - INFO - Request: POST /auth/login - IP: 172.20.10.3
+2026-11-30 06:41:26 - INFO - 172.20.10.3 - - [30/Nov/2026 06:41:26] "POST /auth/login HTTP/1.1" 200 -

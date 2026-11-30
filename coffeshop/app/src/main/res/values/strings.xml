@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">coffeshop</string>
+    <string name="fullnameHint"> Enter your fullname </string>
+    <string name="emailHint"> Enter your email </string>
+    <string name="passwordHint"> Enter your password </string>
+    <string name="registerBtn"> Register </string>
+    <string name="loginBtn"> Login Here </string>
+    <string name="loginMessage"> Login Here </string>
+</resources>
