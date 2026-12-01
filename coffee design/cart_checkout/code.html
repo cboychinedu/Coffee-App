@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface":"#fff8f3","on-secondary":"#ffffff","tertiary-fixed":"#ffdad7","error-container":"#ffdad6","primary":"#090100","tertiary-container":"#301615","on-surface-variant":"#504440","on-background":"#1f1b14","on-primary-fixed-variant":"#5a4137","on-secondary-container":"#78491d","surface-dim":"#e2d9ce","inverse-surface":"#353028","surface-container-high":"#f1e7dc","inverse-on-surface":"#f9efe4","on-error":"#ffffff","surface-container-lowest":"#ffffff","surface-container":"#f6ece1","surface-bright":"#fff8f3","surface-variant":"#ebe1d6","background":"#fff8f3","on-tertiary-fixed":"#2e1413","primary-fixed-dim":"#e3bfb2","secondary":"#845326","on-surface":"#1f1b14","outline-variant":"#d3c3be","primary-fixed":"#ffdbce","primary-container":"#2c1810","tertiary":"#0d0101","on-primary-container":"#9e7e73","error":"#ba1a1a","on-secondary-fixed-variant":"#683c11","on-tertiary":"#ffffff","surface-tint":"#74584e","secondary-fixed-dim":"#fab983","outline":"#827470","secondary-container":"#febc85","on-error-container":"#93000a","surface-container-highest":"#ebe1d6","inverse-primary":"#e3bfb2","on-primary":"#ffffff","on-primary-fixed":"#2a170f","on-tertiary-container":"#a47c78","secondary-fixed":"#ffdcc2","surface-container-low":"#fcf2e7","tertiary-fixed-dim":"#eabcb8","on-tertiary-fixed-variant":"#5f3e3c","on-secondary-fixed":"#2e1500"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"2rem"},"fontFamily":{"headline-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Manrope"],"headline-lg":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-lg":["Manrope"],"label-md":["Manrope"],"headline-md":["Plus Jakarta Sans"],"body-sm":["Manrope"],"body-lg":["Manrope"],"title-md":["Manrope"],"title-lg":["Plus Jakarta Sans"],"body-md":["Manrope"]},"fontSize":{"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(44,24,16,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary">coffee</span><span class="font-title-lg text-title-lg text-on-surface tracking-tight">Roast &amp; Ritual</span></div><div class="flex items-center gap-space-xs"><a aria-label="Cart" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" data-path="cart-and-checkout" href="#"><span class="material-symbols-outlined">shopping_bag</span></a><button aria-label="Notifications" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface"><div class="flex flex-col w-full gap-space-lg">
+<!-- Pickup Spot & Timing Banner -->
+<section class="bg-surface-container-low rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+        Pickup Location
+      </span>
+<button class="font-label-sm text-label-sm text-secondary underline hover:opacity-80 transition-opacity">Change</button>
+</div>
+<div class="flex items-baseline justify-between">
+<h2 class="font-title-lg text-title-lg text-on-surface">Downtown Roastery</h2>
+<span class="font-label-md text-label-md bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+        10-15 mins
+      </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[14px]">pin_drop</span>
+      4th &amp; Pine • Dedicated mobile pick-up counter
+    </p>
+</section>
+<!-- Service Mode Chips -->
+<section class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant">Service Preference</span>
+<div class="grid grid-cols-2 gap-space-sm p-1 bg-surface-container rounded-xl">
+<button class="flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-lg font-label-lg text-label-lg bg-surface-container-lowest text-primary shadow-sm transition-all" id="service-pickup" onclick="selectService('pickup')">
+<span class="material-symbols-outlined text-[18px]">local_cafe</span>
+        In-Cafe Counter
+      </button>
+<button class="flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" id="service-curbside" onclick="selectService('curbside')">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+        Curbside Express
+      </button>
+</div>
+</section>
+<!-- Timing Schedule Toggle -->
+<section class="flex items-center justify-between p-space-md bg-surface-container rounded-xl">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Brew Time</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ready right when you arrive</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-highest p-1 rounded-full">
+<button class="px-3 py-1 bg-primary text-on-primary rounded-full font-label-sm text-label-sm shadow-sm">ASAP</button>
+<button class="px-3 py-1 text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface">Later</button>
+</div>
+</section>
+<!-- Order Items Section -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight flex items-center gap-space-xs">
+        Your Ritual
+        <span class="font-body-sm text-body-sm text-on-surface-variant">(3 items)</span>
+</h3>
+<button class="font-label-sm text-label-sm text-secondary hover:underline">Add more items</button>
+</div>
+<!-- Item 1: Caramel Cortado -->
+<div class="flex gap-space-md p-space-md bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(44,24,16,0.06)] relative overflow-hidden">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Artisanal caramel cortado in an earthy ceramic glass cup with smooth microfoam swirl, golden ambient morning cafe lighting, rich crema reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOIpFqH9ZjFhAmRmzNGOpOBvb7JI_7GwyskkVuYgxTPFzxBDrhCphWxskbZNTEUivhXiWUrlkZfPg_uZfQYpjSbgLd1IdCs4ypWjfH9q9RGZgvT8hnFfHpyScOG7HlnXk4EwdGc4xqtN_Zs08SBTE7Dn3dS6a_hEkgfnBjQrgqBc3w_-W31KVrT75hqM2KmxF-kv6xELuSqEQIx28u_Zaf00C61jTWtxHeKoh_T92T"/>
+</div>
+<div class="flex flex-col flex-1 justify-between min-w-0">
+<div>
+<div class="flex items-start justify-between gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface truncate">Caramel Cortado</h4>
+<span class="font-title-md text-title-md text-on-surface">$4.75</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Medium-Dark Roast • Whole Milk • Extra Shot</p>
+</div>
+<div class="flex items-center justify-between mt-space-sm pt-space-xs border-t-0">
+<button class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5 hover:opacity-80">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+            Customize
+          </button>
+<div class="flex items-center gap-2 bg-surface-container px-2 py-1 rounded-full">
+<button aria-label="Decrease quantity" class="w-6 h-6 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-sm shadow-xs active:scale-95">-</button>
+<span class="font-label-md text-label-md text-on-surface px-1">1</span>
+<button aria-label="Increase quantity" class="w-6 h-6 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-sm shadow-xs active:scale-95">+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Vanilla Oat Latte -->
+<div class="flex gap-space-md p-space-md bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(44,24,16,0.06)] relative overflow-hidden">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Creamy oat milk latte with delicate fern latte art in a speckled sand-colored ceramic cup, warm natural wooden cafe table setting with soft warm shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg0wFG6TgWZyRonXBxD0IAI3QjPyfYDTcXMaM40JrtMXcAkrU9eN9bk0sy5v_16OkHZBbDYWrXotBdwp7zbHH3zXivwV2yD7dD1s5y_ZFwYWSqWRBot5ZyLE75skvKUii5p_cAA6Ip1DItottN7Tek9emzpA3pD8qpkIVihjUrZdyiJ_ZDEgH38alH96ODzHfPVb4rJzHt0Yl6dUkR5XIfLGMn3zrP85_Dufk51KtK"/>
+</div>
+<div class="flex flex-col flex-1 justify-between min-w-0">
+<div>
+<div class="flex items-start justify-between gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface truncate">Vanilla Oat Latte</h4>
+<span class="font-title-md text-title-md text-on-surface">$5.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">12 oz • Minor Figures Oat • Half Sweet (Madagascar Bean)</p>
+</div>
+<div class="flex items-center justify-between mt-space-sm pt-space-xs border-t-0">
+<button class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5 hover:opacity-80">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+            Customize
+          </button>
+<div class="flex items-center gap-2 bg-surface-container px-2 py-1 rounded-full">
+<button aria-label="Decrease quantity" class="w-6 h-6 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-sm shadow-xs active:scale-95">-</button>
+<span class="font-label-md text-label-md text-on-surface px-1">1</span>
+<button aria-label="Increase quantity" class="w-6 h-6 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-sm shadow-xs active:scale-95">+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 3: Ethiopia Pour Over -->
+<div class="flex gap-space-md p-space-md bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(44,24,16,0.06)] relative overflow-hidden">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Clear glass decanter with freshly brewed single-origin pour over coffee, amber coffee stream capturing morning sunlight on marble artisan coffee counter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGJ-BqV3VGM6Dzzt9lFhtw6LcTlVu2d8gG9yAjAtJNJUrHIAyeIRIloEv8irQ-Ip_rdRK_HwrvqM-W6N147AaqWEyzXmpe5Ln3DzO7PIqkyF0XKSKjiLbHPIudC0xzgEkPfL-V-59s0yPlH4xeqhkPqo1wdNhvIpNtPyK7AC0_9IdPPcs9pLoBdMdC-0enMxrQCgzMyeS6fAs6Y0gLmLUvwOfmhJRQLm5cIaZ-sPsR"/>
+</div>
+<div class="flex flex-col flex-1 justify-between min-w-0">
+<div>
+<div class="flex items-start justify-between gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface truncate">Ethiopia Yirgacheffe</h4>
+<span class="font-title-md text-title-md text-on-surface">$5.25</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Light Roast • V60 Pour Over • Notes of Jasmine &amp; Peach</p>
+</div>
+<div class="flex items-center justify-between mt-space-sm pt-space-xs border-t-0">
+<button class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5 hover:opacity-80">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+            Customize
+          </button>
+<div class="flex items-center gap-2 bg-surface-container px-2 py-1 rounded-full">
+<button aria-label="Decrease quantity" class="w-6 h-6 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-sm shadow-xs active:scale-95">-</button>
+<span class="font-label-md text-label-md text-on-surface px-1">1</span>
+<button aria-label="Increase quantity" class="w-6 h-6 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-sm shadow-xs active:scale-95">+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Fresh from the Bakery Pairings -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">bakery_dining</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Fresh from the Hearth</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Warm pairings</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Pastry Card 1 -->
+<div class="bg-surface-container-low p-space-sm rounded-xl flex flex-col justify-between shadow-xs">
+<div class="w-full h-24 rounded-lg overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Flaky golden brown artisanal almond croissant dusted with powdered sugar and sliced toasted almonds on vintage baker paper in soft warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEV3OLPSDO6bCUG07QYJ70-CuZYkowk_XOKxfqHef7ol7vxcn5mixkBg7QWM-RlPmb-V_Hh9qB--UnwT0DsE9NX4vel5wHFxMqBPesfWB30lyN5wOMVvlCRZUBFUZ9LjJvA7kWmsmEviRhhJvTkBHMTJ99BEmOIJi5DBBo8j8x4zstEmXBV1vMw0RHI4BZ9tNRXe0WCMsDIA-_Vjq5ioE5edygfp7TYdUEy9s7okvR"/>
+</div>
+<div class="flex flex-col gap-0.5 mb-space-sm">
+<span class="font-title-md text-title-md text-on-surface leading-tight">Almond Croissant</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">$3.85</span>
+</div>
+<button class="w-full py-1.5 px-space-sm bg-surface-container-lowest text-primary hover:bg-secondary-fixed rounded-full font-label-md text-label-md flex items-center justify-center gap-1 shadow-xs transition-colors" onclick="this.innerHTML='Added ✓'; this.classList.add('bg-secondary-fixed');">
+<span class="material-symbols-outlined text-[16px]">add</span>
+          Add warm
+        </button>
+</div>
+<!-- Pastry Card 2 -->
+<div class="bg-surface-container-low p-space-sm rounded-xl flex flex-col justify-between shadow-xs">
+<div class="w-full h-24 rounded-lg overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Twisted Swedish style cardamom morning bun with glistening coarse crystal pearl sugar and freshly ground aromatic spices on rustic parchment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNTqsw3IN9srba4iCx1XYVnL9xMPw1q5EFc7K1cPDcZHgle76L4lqCZ85wsN0dAwCknvn2jtRnZp-CyS66Tlt_vbq91nZj4x2ZVKcQJ9KJoaZTgUY2VCF6i84U0T-37hAGLVxa1hopxb-o0QJGI7z4NCXeaHAHChOz5kOKoKSYtjMiiZ8a270eCU2RAG4FaoTQQlv-PA658AAMWZ9-TL9bPRJVXHtvDarqRxdTw04V"/>
+</div>
+<div class="flex flex-col gap-0.5 mb-space-sm">
+<span class="font-title-md text-title-md text-on-surface leading-tight">Cardamom Bun</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">$4.20</span>
+</div>
+<button class="w-full py-1.5 px-space-sm bg-surface-container-lowest text-primary hover:bg-secondary-fixed rounded-full font-label-md text-label-md flex items-center justify-center gap-1 shadow-xs transition-colors" onclick="this.innerHTML='Added ✓'; this.classList.add('bg-secondary-fixed');">
+<span class="material-symbols-outlined text-[16px]">add</span>
+          Add warm
+        </button>
+</div>
+</div>
+</section>
+<!-- Barista Gratuity / Tip Selection -->
+<section class="flex flex-col gap-space-sm bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">favorite</span>
+<span class="font-title-md text-title-md text-on-surface">Support Your Baristas</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">100% goes to staff</span>
+</div>
+<!-- Tip Options Buttons -->
+<div class="grid grid-cols-4 gap-space-xs" id="tip-container">
+<button class="tip-btn flex flex-col items-center py-2 px-1 rounded-xl bg-surface-container-lowest text-on-surface transition-all" onclick="selectTip(this, 2.33, '15%')">
+<span class="font-label-lg text-label-lg">15%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$2.33</span>
+</button>
+<button class="tip-btn active flex flex-col items-center py-2 px-1 rounded-xl bg-primary text-on-primary shadow-sm transition-all" onclick="selectTip(this, 3.10, '20%')">
+<span class="font-label-lg text-label-lg font-bold">20%</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">$3.10</span>
+</button>
+<button class="tip-btn flex flex-col items-center py-2 px-1 rounded-xl bg-surface-container-lowest text-on-surface transition-all" onclick="selectTip(this, 3.88, '25%')">
+<span class="font-label-lg text-label-lg">25%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$3.88</span>
+</button>
+<button class="tip-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-surface-container-lowest text-on-surface transition-all" onclick="selectTip(this, 0, 'Custom')">
+<span class="font-label-md text-label-md">Custom</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">tune</span>
+</button>
+</div>
+</section>
+<!-- Payment Method Drawer Selector -->
+<section class="flex flex-col gap-space-xs bg-surface-container-lowest p-space-md rounded-xl shadow-xs">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Payment Method</span>
+<button class="font-label-sm text-label-sm text-secondary hover:underline">Change</button>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-7 bg-primary rounded-md flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[18px]">card_membership</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-on-surface">Ritual Member Card</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 bg-secondary-fixed text-on-secondary-fixed rounded">Auto-Reload</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Balance: $24.50 remaining</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+</div>
+</section>
+<!-- Order Financial Breakdown -->
+<section class="flex flex-col gap-space-sm p-space-md bg-surface-container-low rounded-xl">
+<h4 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Order Summary</h4>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span>Subtotal</span>
+<span class="text-on-surface font-semibold">$15.50</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span>Estimated Sales Tax</span>
+<span class="text-on-surface font-semibold">$1.32</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span class="flex items-center gap-1">
+        Barista Gratuity
+        <span class="text-xs bg-surface-container px-1.5 py-0.5 rounded-full" id="tip-label">20%</span>
+</span>
+<span class="text-on-surface font-semibold" id="tip-amount-display">$3.10</span>
+</div>
+<div class="pt-space-sm flex justify-between items-baseline border-t border-on-surface/10 mt-1">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface">Total</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Earns 38 Ritual Beans ✦</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface tracking-tight" id="total-amount-display">$19.92</span>
+</div>
+</section>
+<!-- Note for the Barista -->
+<div class="flex items-center gap-space-sm px-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">sticky_note_2</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none" placeholder="Add a warm note for the barista (e.g. extra hot)..." type="text"/>
+</div>
+<!-- Primary CTA Button -->
+<div class="pt-space-xs pb-space-sm">
+<button class="w-full py-4 px-space-lg bg-primary text-on-primary rounded-full font-title-lg text-title-lg flex items-center justify-between shadow-[0_8px_24px_rgba(44,24,16,0.22)] active:scale-[0.98] transition-all" onclick="triggerOrderSuccess(this)">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed">lock</span>
+<span>Place Order</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="text-primary-fixed font-normal">•</span>
+<span id="cta-total-display">$19.92</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</button>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant mt-2">
+      Encrypted payment • Freshly ground to order
+    </p>
+</div>
+</div>
+<script>
+  function selectService(mode) {
+    const pickupBtn = document.getElementById('service-pickup');
+    const curbsideBtn = document.getElementById('service-curbside');
+    if (mode === 'pickup') {
+      pickupBtn.className = 'flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-lg font-label-lg text-label-lg bg-surface-container-lowest text-primary shadow-sm transition-all';
+      curbsideBtn.className = 'flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all';
+    } else {
+      curbsideBtn.className = 'flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-lg font-label-lg text-label-lg bg-surface-container-lowest text-primary shadow-sm transition-all';
+      pickupBtn.className = 'flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all';
+    }
+  }
+
+  function selectTip(btn, amount, label) {
+    const buttons = document.querySelectorAll('#tip-container .tip-btn');
+    buttons.forEach(b => {
+      b.className = 'tip-btn flex flex-col items-center py-2 px-1 rounded-xl bg-surface-container-lowest text-on-surface transition-all';
+      const subspan = b.querySelector('span:last-child');
+      if (subspan) subspan.className = 'font-body-sm text-body-sm text-on-surface-variant';
+    });
+    
+    btn.className = 'tip-btn active flex flex-col items-center py-2 px-1 rounded-xl bg-primary text-on-primary shadow-sm transition-all';
+    const activeSubspan = btn.querySelector('span:last-child');
+    if (activeSubspan) activeSubspan.className = 'font-body-sm text-body-sm text-primary-fixed-dim';
+
+    const subtotal = 15.50;
+    const tax = 1.32;
+    const finalTotal = (subtotal + tax + amount).toFixed(2);
+
+    document.getElementById('tip-label').textContent = label;
+    document.getElementById('tip-amount-display').textContent = '$' + amount.toFixed(2);
+    document.getElementById('total-amount-display').textContent = '$' + finalTotal;
+    document.getElementById('cta-total-display').textContent = '$' + finalTotal;
+  }
+
+  function triggerOrderSuccess(button) {
+    button.innerHTML = '<span class="material-symbols-outlined animate-spin text-[22px]">progress_activity</span><span>Brewing Your Ritual...</span>';
+    button.disabled = true;
+    setTimeout(() => {
+      button.className = "w-full py-4 px-space-lg bg-secondary text-on-secondary rounded-full font-title-lg text-title-lg flex items-center justify-center gap-2 shadow-md";
+      button.innerHTML = '<span class="material-symbols-outlined text-[24px]">coffee</span><span>Order #104 Placed!</span>';
+    }, 1200);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(44,24,16,0.05)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-margin"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[48px] min-h-[48px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="coffee-shop-dashboard" href="#"><span class="material-symbols-outlined">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[48px] min-h-[48px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="#"><span class="material-symbols-outlined">local_cafe</span><span class="font-label-sm text-label-sm">Menu</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[48px] min-h-[48px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="cart-and-checkout" href="#"><span class="material-symbols-outlined">shopping_bag</span><span class="font-label-sm text-label-sm">Cart</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[48px] min-h-[48px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders" href="#"><span class="material-symbols-outlined">receipt_long</span><span class="font-label-sm text-label-sm">Orders</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[48px] min-h-[48px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined">person</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>
