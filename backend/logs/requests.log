@@ -60,3 +60,59 @@
 2026-11-30 06:41:23 - INFO -  * Debugger PIN: 133-917-514
 2026-11-30 06:41:26 - INFO - Request: POST /auth/login - IP: 172.20.10.3
 2026-11-30 06:41:26 - INFO - 172.20.10.3 - - [30/Nov/2026 06:41:26] "POST /auth/login HTTP/1.1" 200 -
+2026-12-04 09:21:00 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.4:3001
+2026-12-04 09:21:00 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-04 09:21:00 - INFO -  * Restarting with stat
+2026-12-04 09:21:00 - WARNING -  * Debugger is active!
+2026-12-04 09:21:00 - INFO -  * Debugger PIN: 133-917-514
+2026-12-04 09:21:46 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:21:46 - INFO - 172.20.10.4 - - [04/Dec/2026 09:21:46] "POST /auth/register HTTP/1.1" 200 -
+2026-12-04 09:22:10 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/auth/registerRoute/registerRoute.py', reloading
+2026-12-04 09:22:10 - INFO -  * Restarting with stat
+2026-12-04 09:22:10 - WARNING -  * Debugger is active!
+2026-12-04 09:22:10 - INFO -  * Debugger PIN: 133-917-514
+2026-12-04 09:22:14 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:22:14 - INFO - 172.20.10.4 - - [04/Dec/2026 09:22:14] "POST /auth/register HTTP/1.1" 200 -
+2026-12-04 09:22:56 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:22:56 - INFO - 172.20.10.4 - - [04/Dec/2026 09:22:56] "[33mPOST /auth/register HTTP/1.1[0m" 404 -
+2026-12-04 09:23:13 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:23:13 - INFO - 172.20.10.4 - - [04/Dec/2026 09:23:13] "POST /auth/register HTTP/1.1" 200 -
+2026-12-04 09:23:22 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:23:22 - INFO - 172.20.10.4 - - [04/Dec/2026 09:23:22] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2026-12-04 09:23:38 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:23:38 - INFO - 172.20.10.4 - - [04/Dec/2026 09:23:38] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2026-12-04 09:23:50 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:23:50 - INFO - 172.20.10.4 - - [04/Dec/2026 09:23:50] "[35m[1mPOST /auth/register HTTP/1.1[0m" 500 -
+2026-12-04 09:26:27 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.4:3001
+2026-12-04 09:26:27 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-04 09:26:27 - INFO -  * Restarting with stat
+2026-12-04 09:26:27 - WARNING -  * Debugger is active!
+2026-12-04 09:26:27 - INFO -  * Debugger PIN: 133-917-514
+2026-12-04 09:26:31 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:26:31 - INFO - 172.20.10.4 - - [04/Dec/2026 09:26:31] "[35m[1mPOST /auth/register HTTP/1.1[0m" 500 -
+2026-12-04 09:26:39 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:26:39 - INFO - 172.20.10.4 - - [04/Dec/2026 09:26:39] "[35m[1mPOST /auth/register HTTP/1.1[0m" 500 -
+2026-12-04 09:28:55 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/database/auth/register/registerDb.py', reloading
+2026-12-04 09:28:55 - INFO -  * Restarting with stat
+2026-12-04 09:28:55 - WARNING -  * Debugger is active!
+2026-12-04 09:28:55 - INFO -  * Debugger PIN: 133-917-514
+2026-12-04 09:29:07 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.4:3001
+2026-12-04 09:29:07 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-04 09:29:07 - INFO -  * Restarting with stat
+2026-12-04 09:29:08 - WARNING -  * Debugger is active!
+2026-12-04 09:29:08 - INFO -  * Debugger PIN: 133-917-514
+2026-12-04 09:29:11 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:29:11 - INFO - 172.20.10.4 - - [04/Dec/2026 09:29:11] "POST /auth/register HTTP/1.1" 200 -
+2026-12-04 09:29:17 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:29:17 - INFO - 172.20.10.4 - - [04/Dec/2026 09:29:17] "[32mPOST /auth/register HTTP/1.1[0m" 301 -
+2026-12-04 09:29:18 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-04 09:29:18 - INFO - 172.20.10.4 - - [04/Dec/2026 09:29:18] "[32mPOST /auth/register HTTP/1.1[0m" 301 -
