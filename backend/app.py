@@ -13,6 +13,7 @@ from flask import Flask, url_for, session, request, redirect, jsonify
 load_dotenv(find_dotenv(), verbose=True) 
 
 # Importing the routes 
+from routes.api.apiRoute import api
 from routes.auth.authRoute import auth
 
 # Creating the flask application 
@@ -101,6 +102,7 @@ def override_url_for():
     return dict(url_for=dated_url_for) 
 
 # Registering the blueprint for the users
+app.register_blueprint(api, url_prefix="/api")
 app.register_blueprint(auth, url_prefix="/auth")
 
 # Running the backend server 

@@ -6,10 +6,12 @@ import psycopg2
 from psycopg2.extras import RealDictCursor
 from .auth.login.loginDb import LoginDatabase
 from .auth.register.registerDb import RegisterDatabase
+from .userVerification.userVerification import UserVerifcation
 
 # Creating a class for handling the database connections 
 class DataBaseConnection(
-        RegisterDatabase, LoginDatabase
+        RegisterDatabase, LoginDatabase, 
+        UserVerifcation
     ):
     # Initializing the class 
     def __init__(self):

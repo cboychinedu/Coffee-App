@@ -292,3 +292,127 @@
 2026-12-05 22:03:23 - INFO - 172.20.10.4 - - [05/Dec/2026 22:03:23] "POST /auth/register HTTP/1.1" 200 -
 2026-12-05 22:03:40 - INFO - Request: POST /auth/login - IP: 172.20.10.4
 2026-12-05 22:03:40 - INFO - 172.20.10.4 - - [05/Dec/2026 22:03:40] "POST /auth/login HTTP/1.1" 200 -
+2026-12-05 22:13:25 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/dashboard/dashboardRoute.py', reloading
+2026-12-05 22:13:25 - INFO -  * Restarting with stat
+2026-12-05 22:13:25 - WARNING -  * Debugger is active!
+2026-12-05 22:13:25 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:14:52 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/apiRoute.py', reloading
+2026-12-05 22:14:52 - INFO -  * Restarting with stat
+2026-12-05 22:14:52 - WARNING -  * Debugger is active!
+2026-12-05 22:14:52 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:15:38 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/app.py', reloading
+2026-12-05 22:15:38 - INFO -  * Restarting with stat
+2026-12-05 22:15:38 - WARNING -  * Debugger is active!
+2026-12-05 22:15:38 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:15:56 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/app.py', reloading
+2026-12-05 22:15:56 - INFO -  * Restarting with stat
+2026-12-05 22:15:57 - WARNING -  * Debugger is active!
+2026-12-05 22:15:57 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:28:25 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/middlewares/usersTokenVerification/tokenVerification.py', reloading
+2026-12-05 22:28:25 - INFO -  * Restarting with stat
+2026-12-05 22:28:26 - WARNING -  * Debugger is active!
+2026-12-05 22:28:26 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:29:38 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/dashboard/dashboardRoute.py', reloading
+2026-12-05 22:29:38 - INFO -  * Restarting with stat
+2026-12-05 22:29:38 - WARNING -  * Debugger is active!
+2026-12-05 22:29:38 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:30:07 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/dashboard/dashboardRoute.py', reloading
+2026-12-05 22:30:07 - INFO -  * Restarting with stat
+2026-12-05 22:30:07 - WARNING -  * Debugger is active!
+2026-12-05 22:30:07 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:31:09 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/dashboard/dashboardRoute.py', reloading
+2026-12-05 22:31:09 - INFO -  * Restarting with stat
+2026-12-05 22:31:10 - WARNING -  * Debugger is active!
+2026-12-05 22:31:10 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:31:16 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:31:16 - INFO - 172.20.10.4 - - [05/Dec/2026 22:31:16] "[31m[1mPOST /api/dashboard HTTP/1.1[0m" 401 -
+2026-12-05 22:32:01 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:32:01 - INFO - 172.20.10.4 - - [05/Dec/2026 22:32:01] "[31m[1mPOST /api/dashboard HTTP/1.1[0m" 401 -
+2026-12-05 22:32:16 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:32:16 - INFO - 172.20.10.4 - - [05/Dec/2026 22:32:16] "[31m[1mPOST /api/dashboard HTTP/1.1[0m" 401 -
+2026-12-05 22:33:07 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 22:33:07 - INFO - 172.20.10.4 - - [05/Dec/2026 22:33:07] "POST /auth/login HTTP/1.1" 200 -
+2026-12-05 22:33:21 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:33:21 - INFO - 172.20.10.4 - - [05/Dec/2026 22:33:21] "[35m[1mPOST /api/dashboard HTTP/1.1[0m" 500 -
+2026-12-05 22:33:53 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/dashboard/dashboardRoute.py', reloading
+2026-12-05 22:33:53 - INFO -  * Restarting with stat
+2026-12-05 22:33:53 - WARNING -  * Debugger is active!
+2026-12-05 22:33:53 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:34:06 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/routes/api/dashboard/dashboardRoute.py', reloading
+2026-12-05 22:34:06 - INFO -  * Restarting with stat
+2026-12-05 22:34:06 - WARNING -  * Debugger is active!
+2026-12-05 22:34:06 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:34:11 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:34:11 - INFO - 172.20.10.4 - - [05/Dec/2026 22:34:11] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 22:34:23 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:34:23 - INFO - 172.20.10.4 - - [05/Dec/2026 22:34:23] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 22:49:08 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/middlewares/usersTokenVerification/tokenVerification.py', reloading
+2026-12-05 22:49:08 - INFO -  * Restarting with stat
+2026-12-05 22:49:08 - WARNING -  * Debugger is active!
+2026-12-05 22:49:08 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:50:16 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:50:16 - INFO - 172.20.10.4 - - [05/Dec/2026 22:50:16] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 22:50:29 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:50:29 - INFO - 172.20.10.4 - - [05/Dec/2026 22:50:29] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 22:50:37 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:50:37 - INFO - 172.20.10.4 - - [05/Dec/2026 22:50:37] "[31m[1mPOST /api/dashboard HTTP/1.1[0m" 401 -
+2026-12-05 22:50:47 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:50:47 - INFO - 172.20.10.4 - - [05/Dec/2026 22:50:47] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 22:51:14 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/middlewares/usersTokenVerification/tokenVerification.py', reloading
+2026-12-05 22:51:14 - INFO -  * Restarting with stat
+2026-12-05 22:51:14 - WARNING -  * Debugger is active!
+2026-12-05 22:51:14 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 22:51:17 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 22:51:17 - INFO - 172.20.10.4 - - [05/Dec/2026 22:51:17] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 23:01:16 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/database/userVerification/userVerification.py', reloading
+2026-12-05 23:01:16 - INFO -  * Restarting with stat
+2026-12-05 23:01:16 - WARNING -  * Debugger is active!
+2026-12-05 23:01:16 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:03:18 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/database/userVerification/userVerification.py', reloading
+2026-12-05 23:03:18 - INFO -  * Restarting with stat
+2026-12-05 23:03:18 - WARNING -  * Debugger is active!
+2026-12-05 23:03:18 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:05:06 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/database/connect.py', reloading
+2026-12-05 23:05:06 - INFO -  * Restarting with stat
+2026-12-05 23:05:07 - WARNING -  * Debugger is active!
+2026-12-05 23:05:07 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:05:49 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/middlewares/usersTokenVerification/tokenVerification.py', reloading
+2026-12-05 23:05:49 - INFO -  * Restarting with stat
+2026-12-05 23:05:50 - WARNING -  * Debugger is active!
+2026-12-05 23:05:50 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:06:49 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.4:3001
+2026-12-05 23:06:49 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-05 23:06:49 - INFO -  * Restarting with stat
+2026-12-05 23:06:49 - WARNING -  * Debugger is active!
+2026-12-05 23:06:49 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:06:52 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:06:52 - INFO - 172.20.10.4 - - [05/Dec/2026 23:06:52] "[35m[1mPOST /api/dashboard HTTP/1.1[0m" 500 -
+2026-12-05 23:07:04 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:07:04 - INFO - 172.20.10.4 - - [05/Dec/2026 23:07:04] "[35m[1mPOST /api/dashboard HTTP/1.1[0m" 500 -
+2026-12-05 23:07:59 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/middlewares/usersTokenVerification/tokenVerification.py', reloading
+2026-12-05 23:07:59 - INFO -  * Restarting with stat
+2026-12-05 23:07:59 - WARNING -  * Debugger is active!
+2026-12-05 23:07:59 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:08:02 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:08:02 - INFO - 172.20.10.4 - - [05/Dec/2026 23:08:02] "[35m[1mPOST /api/dashboard HTTP/1.1[0m" 500 -
+2026-12-05 23:08:59 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/database/userVerification/userVerification.py', reloading
+2026-12-05 23:09:00 - INFO -  * Restarting with stat
+2026-12-05 23:09:00 - WARNING -  * Debugger is active!
+2026-12-05 23:09:00 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:09:07 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:09:07 - INFO - 172.20.10.4 - - [05/Dec/2026 23:09:07] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 23:09:09 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:09:09 - INFO - 172.20.10.4 - - [05/Dec/2026 23:09:09] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 23:09:44 - INFO -  * Detected change in '/Users/mbonuchinedum/Documents/Projects/coffeShopApp/backend/middlewares/usersTokenVerification/tokenVerification.py', reloading
+2026-12-05 23:09:44 - INFO -  * Restarting with stat
+2026-12-05 23:09:45 - WARNING -  * Debugger is active!
+2026-12-05 23:09:45 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 23:11:03 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:11:03 - INFO - 172.20.10.4 - - [05/Dec/2026 23:11:03] "POST /api/dashboard HTTP/1.1" 200 -
+2026-12-05 23:11:09 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:11:09 - INFO - 172.20.10.4 - - [05/Dec/2026 23:11:09] "[31m[1mPOST /api/dashboard HTTP/1.1[0m" 401 -
+2026-12-05 23:11:15 - INFO - Request: POST /api/dashboard - IP: 172.20.10.4
+2026-12-05 23:11:15 - INFO - 172.20.10.4 - - [05/Dec/2026 23:11:15] "POST /api/dashboard HTTP/1.1" 200 -
