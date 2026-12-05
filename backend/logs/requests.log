@@ -264,3 +264,31 @@
 2026-12-05 18:35:37 - INFO -  * Restarting with stat
 2026-12-05 18:35:37 - WARNING -  * Debugger is active!
 2026-12-05 18:35:37 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 19:44:22 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3001
+ * Running on http://172.20.10.4:3001
+2026-12-05 19:44:22 - INFO - [33mPress CTRL+C to quit[0m
+2026-12-05 19:44:22 - INFO -  * Restarting with stat
+2026-12-05 19:44:22 - WARNING -  * Debugger is active!
+2026-12-05 19:44:22 - INFO -  * Debugger PIN: 133-917-514
+2026-12-05 20:06:28 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 20:06:28 - INFO - 172.20.10.4 - - [05/Dec/2026 20:06:28] "POST /auth/login HTTP/1.1" 200 -
+2026-12-05 20:06:38 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 20:06:38 - INFO - 172.20.10.4 - - [05/Dec/2026 20:06:38] "POST /auth/login HTTP/1.1" 200 -
+2026-12-05 20:06:47 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 20:06:47 - INFO - 172.20.10.4 - - [05/Dec/2026 20:06:47] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2026-12-05 20:07:03 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 20:07:03 - INFO - 172.20.10.4 - - [05/Dec/2026 20:07:03] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2026-12-05 21:26:59 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 21:26:59 - INFO - 172.20.10.4 - - [05/Dec/2026 21:26:59] "POST /auth/login HTTP/1.1" 200 -
+2026-12-05 22:02:15 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 22:02:15 - INFO - 172.20.10.4 - - [05/Dec/2026 22:02:15] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2026-12-05 22:02:19 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 22:02:19 - INFO - 172.20.10.4 - - [05/Dec/2026 22:02:19] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2026-12-05 22:02:22 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 22:02:22 - INFO - 172.20.10.4 - - [05/Dec/2026 22:02:22] "POST /auth/login HTTP/1.1" 200 -
+2026-12-05 22:03:23 - INFO - Request: POST /auth/register - IP: 172.20.10.4
+2026-12-05 22:03:23 - INFO - 172.20.10.4 - - [05/Dec/2026 22:03:23] "POST /auth/register HTTP/1.1" 200 -
+2026-12-05 22:03:40 - INFO - Request: POST /auth/login - IP: 172.20.10.4
+2026-12-05 22:03:40 - INFO - 172.20.10.4 - - [05/Dec/2026 22:03:40] "POST /auth/login HTTP/1.1" 200 -

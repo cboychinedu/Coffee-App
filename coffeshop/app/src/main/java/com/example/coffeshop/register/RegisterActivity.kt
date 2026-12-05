@@ -1,5 +1,6 @@
-package com.example.coffeshop
+package com.example.coffeshop.register
 
+// Importing the necessary modules
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
@@ -9,12 +10,17 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
-import com.example.coffeshop.requests.ApiClient
+import com.example.coffeshop.main.MainActivity
+import com.example.coffeshop.R
+import com.example.coffeshop.login.LoginActivity
+import com.example.coffeshop.requests.RegisterApiClient
 import com.example.coffeshop.requests.RegisterRequest
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.textfield.TextInputEditText
 import kotlinx.coroutines.launch
+import org.json.JSONObject
 
+// Creating the login activity class
 class RegisterActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -62,7 +68,7 @@ class RegisterActivity : AppCompatActivity() {
         lifecycleScope.launch {
             registerBtn.isEnabled = false
             try {
-                val response = ApiClient.authApi.registerUser(request)
+                val response = RegisterApiClient.authApi.registerUser(request)
                 if (response.isSuccessful) {
                     Toast.makeText(
                         this@RegisterActivity,
@@ -75,7 +81,7 @@ class RegisterActivity : AppCompatActivity() {
                     //
                     val rawError = response.errorBody()?.string();
                     val errorMsg = try {
-                        org.json.JSONObject(rawError ?: "").optString("message").ifBlank { null }
+                        JSONObject(rawError ?: "").optString("message").ifBlank { null }
                     } catch (_: Exception) {
                         null
                     } ?: "HTTP ${response.code()}"

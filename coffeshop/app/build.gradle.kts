@@ -8,6 +8,17 @@ android {
         version = release(37)
     }
 
+    sourceSets {
+        getByName("main") {
+            res.srcDirs(
+                "src/main/res",
+                "src/main/resLogin",
+                "src/main/resRegister",
+                "src/main/resDashboard"
+            )
+        }
+    }
+
     defaultConfig {
         applicationId = "com.example.coffeshop"
         minSdk = 24
@@ -33,6 +44,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("com.squareup.retrofit2:retrofit:3.0.0")
     implementation("com.squareup.retrofit2:converter-gson:3.0.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.0")
