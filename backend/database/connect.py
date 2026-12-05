@@ -4,15 +4,18 @@
 import os 
 import psycopg2
 from psycopg2.extras import RealDictCursor
+from .auth.login.loginDb import LoginDatabase
 from .auth.register.registerDb import RegisterDatabase
 
 # Creating a class for handling the database connections 
-class DataBaseConnection(RegisterDatabase):
+class DataBaseConnection(
+        RegisterDatabase, LoginDatabase
+    ):
     # Initializing the class 
     def __init__(self):
         # Setting the necessary configurations 
         self.host = os.getenv("dataBaseHost", "localhost")
-        self.port = 5432 
+        self.port = os.getenv("dataBasePort", 5432) 
         self.dbName = os.getenv("dataBaseName", "postgres")
         self.password = os.getenv("dataBasePassword")
 

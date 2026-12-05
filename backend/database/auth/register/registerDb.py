@@ -1,9 +1,5 @@
 #!/usr/bin/env python3 
 
-# Importing the necessary modules 
-import os 
-import psycopg2
-
 # Creating a class to handle the register database 
 class RegisterDatabase: 
     # Creating a method for inserting the new user 

@@ -1,10 +1,6 @@
 #!/usr/bin/env python3 
 
-# Importing the necessary modules 
-import re
-import os 
-import jwt 
-import json 
+# Importing the necessary modules  
 import bcrypt
 from datetime import datetime
 from database.connect import db

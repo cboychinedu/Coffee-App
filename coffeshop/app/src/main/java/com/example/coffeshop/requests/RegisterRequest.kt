@@ -1,4 +1,4 @@
-package com.example.coffeshop
+package com.example.coffeshop.requests
 
 // Importing the necessary modules
 import retrofit2.Response
