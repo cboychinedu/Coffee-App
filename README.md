@@ -1,8 +1,8 @@
 # Coffee Shop Application
 
-<p align="center">
-  <img src="./images/logo.png" alt="Coffee Shop Application logo" width="180">
-</p>
+
+<img src="./images/logo.png" alt="Coffee Shop Application logo">
+
 
 Coffee Shop Application is a full-stack coffee ordering and membership prototype consisting of a native Android client and a Flask REST API with PostgreSQL persistence. The Android app provides branded welcome, registration, and login screens, and can submit account registration details to the backend.
 
